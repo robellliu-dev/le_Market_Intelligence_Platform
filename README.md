@@ -357,3 +357,10 @@ This software is provided for informational and educational purposes only. It do
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for the full text.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](LICENSE)
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-04-01
